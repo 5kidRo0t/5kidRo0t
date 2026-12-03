@@ -11,7 +11,7 @@ This repository contains malware samples and analysis strictly for **educational
 If you discover a vulnerability or security concern related to this repository (e.g., abuse, unintended exposure, or misuse):
 
 - **Do not open a public issue.**
-- Please contact the maintainer directly at: 📧 skidoroot@gmail.com
+- Please contact the maintainer directly at: 📧 skidoxroot@gmail.com
 
 ## ⚠️ About Dangerous Content
 
