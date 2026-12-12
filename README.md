@@ -15,13 +15,27 @@
 Please see [SECURITY.md](./SECURITY.md) for how to report it responsibly.
 </h2>
 
-Me gusta mucho el análisis de malware y crear herramientas que puedan ayudar a otros en ciberseguridad. 
-Ahora mismo estoy trabajando en [VenomStrike](https://github.com/5kidRo0t/VenomStrike).
+Soy un apasionado de la ciberseguridad, especialmente del **análisis de malware y la ingeniería inversa**. Como investigador independiente, dedico parte de mi tiempo a estudiar muestras de software malicioso, comprender su funcionamiento, analizar sus técnicas y profundizar en el comportamiento de las amenazas informáticas.
+
+Me interesa tanto el análisis estático como el dinámico, utilizando diferentes herramientas y entornos aislados para investigar ejecutables, identificar comportamientos sospechosos y mejorar mis conocimientos sobre los sistemas operativos y sus mecanismos de seguridad.
+
+También disfruto desarrollando herramientas de código abierto que puedan facilitar el trabajo de otros investigadores y aportar algo útil a la comunidad de ciberseguridad.
+
+Actualmente estoy desarrollando **[VenomStrike](https://github.com/5kidRo0t/VenomStrike)**, una plataforma local de análisis de malware que busca integrar diferentes herramientas en un único entorno, permitiendo analizar, organizar y estudiar muestras de manera más sencilla.
+
+**Mi principal motivación es seguir aprendiendo, experimentar con nuevas tecnologías y compartir lo que desarrollo con la comunidad.**
 
 //////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
 
-I really enjoy malware analysis and creating tools that can help others in cybersecurity.
-Right now, I’m working on [VenomStrike](https://github.com/5kidRo0t/VenomStrike).
+I'm passionate about cybersecurity, particularly **malware analysis and reverse engineering**. As an independent researcher, I spend part of my free time studying malicious software samples, understanding how they work, examining their techniques, and learning more about the behavior of cyber threats.
+
+I'm interested in both static and dynamic analysis, using different tools and isolated environments to investigate executables, identify suspicious behavior, and deepen my understanding of operating systems and their security mechanisms.
+
+I also enjoy developing open-source tools that can make other researchers' work easier and contribute something useful to the cybersecurity community.
+
+I'm currently developing **[VenomStrike](https://github.com/5kidRo0t/VenomStrike)**, a local malware analysis platform designed to bring multiple analysis tools together in a single environment, making it easier to analyze, organize, and study malware samples.
+
+**My main motivation is to keep learning, experiment with new technologies, and share what I build with the community.**
 
 ![REMnux](https://img.shields.io/badge/REMnux-2D2D2D?style=flat&logo=gnu-bash&logoColor=white)
 ![Ghidra](https://img.shields.io/badge/Ghidra-red?style=flat&logo=ghidra)
